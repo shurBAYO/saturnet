@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" font-family="DejaVu Sans, Verdana, sans-serif"><rect width="1200" height="372" fill="#0b1030"/>
+<text x="40" y="44" font-size="24" fill="#ffd23f" font-weight="700">Pines del puerto de mando de la Saturn y colores de MI cable</text>
+<text x="40" y="74" font-size="18" fill="#e8ebff">El número es el pin de la consola al que va cada hilo. Se cuenta desde el +5V.</text>
+<rect x="40" y="94" width="1120" height="184" rx="26" fill="#dfe3f2"/>
+<rect x="48.0" y="100" width="108" height="172" rx="16" fill="none" stroke="#d00020" stroke-width="4"/>
+<text x="102.0" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 1</text>
+<text x="102.0" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">+5V</text>
+<text x="102.0" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">azul</text>
+<circle cx="102.0" cy="176" r="28" fill="#2f7bff" stroke="#111737" stroke-width="3"/>
+<text x="226.5" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 2</text>
+<text x="226.5" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">D1</text>
+<text x="226.5" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">verde</text>
+<circle cx="226.5" cy="176" r="28" fill="#2f9e4f" stroke="#111737" stroke-width="3"/>
+<text x="351.0" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 3</text>
+<text x="351.0" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">D0</text>
+<text x="351.0" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">negro</text>
+<circle cx="351.0" cy="176" r="28" fill="#000000" stroke="#111737" stroke-width="3"/>
+<text x="475.5" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 4</text>
+<text x="475.5" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">TH</text>
+<text x="475.5" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">naranja</text>
+<circle cx="475.5" cy="176" r="28" fill="#f28c28" stroke="#111737" stroke-width="3"/>
+<text x="600.0" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 5</text>
+<text x="600.0" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">TR</text>
+<text x="600.0" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">rojo</text>
+<circle cx="600.0" cy="176" r="28" fill="#e5383b" stroke="#111737" stroke-width="3"/>
+<text x="724.5" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 6</text>
+<text x="724.5" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">TL</text>
+<text x="724.5" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">marrón</text>
+<circle cx="724.5" cy="176" r="28" fill="#8a5a34" stroke="#111737" stroke-width="3"/>
+<text x="849.0" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 7</text>
+<text x="849.0" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">D3</text>
+<text x="849.0" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">amarillo</text>
+<circle cx="849.0" cy="176" r="28" fill="#e8c52a" stroke="#111737" stroke-width="3"/>
+<text x="973.5" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 8</text>
+<text x="973.5" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">D2</text>
+<text x="973.5" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">gris</text>
+<circle cx="973.5" cy="176" r="28" fill="#8d94a8" stroke="#111737" stroke-width="3"/>
+<rect x="1044.0" y="100" width="108" height="172" rx="16" fill="none" stroke="#d00020" stroke-width="4"/>
+<text x="1098.0" y="130" font-size="22" font-weight="700" fill="#111737" text-anchor="middle">pin 9</text>
+<text x="1098.0" y="232" font-size="20" font-weight="700" fill="#111737" text-anchor="middle">GND</text>
+<text x="1098.0" y="258" font-size="16" font-weight="400" fill="#111737" text-anchor="middle">blanco</text>
+<circle cx="1098.0" cy="176" r="28" fill="#ffffff" stroke="#111737" stroke-width="3"/>
+<text x="40" y="314" font-size="18" font-weight="700" fill="#ffd23f">⚠ Tu cable puede tener otros colores. Los que nunca puedes confundir son el +5V y la masa:</text>
+<text x="40" y="342" font-size="18" font-weight="700" fill="#ffd23f">    mídelos siempre. En la mayoría de aparatos el rojo es +5V; en mi cable, NO.</text></svg>

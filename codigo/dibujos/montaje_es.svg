@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" font-family="DejaVu Sans, Verdana, sans-serif"><rect width="1200" height="860" fill="#0b1030"/>
+<text x="40" y="48" font-size="26" fill="#ffd23f" font-weight="700" text-anchor="start">SATURNET: montaje con conversor de niveles</text>
+<rect x="40" y="80" width="210" height="610" rx="14" fill="#1a2350" stroke="#5a6ab8" stroke-width="2"/>
+<text x="145.0" y="112" font-size="21" fill="#fff" font-weight="700" text-anchor="middle">SATURN</text>
+<text x="145.0" y="134" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="middle">puerto de mando 2</text>
+<rect x="470" y="80" width="260" height="610" rx="14" fill="#1a2350" stroke="#5a6ab8" stroke-width="2"/>
+<text x="600.0" y="112" font-size="21" fill="#fff" font-weight="700" text-anchor="middle">CONVERSOR</text>
+<text x="600.0" y="134" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="middle">de niveles, 8 canales</text>
+<rect x="940" y="80" width="220" height="610" rx="14" fill="#1a2350" stroke="#5a6ab8" stroke-width="2"/>
+<text x="1050.0" y="112" font-size="21" fill="#fff" font-weight="700" text-anchor="middle">ESP32</text>
+<text x="1050.0" y="134" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="middle">placa de 30 o 38 patas</text>
+<text x="482" y="160" font-size="13" fill="#8ab8ff" font-weight="700" text-anchor="start">lado HV (5 V)</text>
+<text x="718" y="160" font-size="13" fill="#7fe3d8" font-weight="700" text-anchor="end">lado LV (3,3 V)</text>
+<text x="145" y="157" font-size="14" fill="#ffd23f" font-weight="700" text-anchor="middle">nº = pin de la consola</text>
+<path d="M250 190 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 190 H470" fill="none" stroke="#2f7bff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M340 190 V730 H1185 V190 H1160" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M340 190 V730 H1185 V190 H1160" fill="none" stroke="#2f7bff" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="340" cy="190" r="8" fill="#2f7bff" stroke="#fff" stroke-width="2"/>
+<text x="235" y="196" font-size="17" fill="#fff" font-weight="700" text-anchor="end">1 · +5V</text>
+<text x="486" y="196" font-size="17" fill="#fff" font-weight="700" text-anchor="start">HV</text>
+<text x="955" y="196" font-size="17" fill="#fff" font-weight="700" text-anchor="start">VIN</text>
+<text x="620" y="722" font-size="14" fill="#8ab8ff" font-weight="700" text-anchor="start">+5V → VIN: alimenta el ESP32</text>
+<path d="M730 240 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 240 H940" fill="none" stroke="#35d0c0" stroke-width="6" stroke-linejoin="round"/>
+<text x="714" y="246" font-size="17" fill="#fff" font-weight="700" text-anchor="end">LV</text>
+<text x="955" y="246" font-size="17" fill="#fff" font-weight="700" text-anchor="start">3V3</text>
+<path d="M250 300 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 300 H470" fill="none" stroke="#f28c28" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 300 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 300 H940" fill="none" stroke="#f28c28" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 300 H640" stroke="#f28c28" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="306" font-size="17" fill="#fff" font-weight="700" text-anchor="end">4 · TH</text>
+<text x="486" y="306" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV1</text>
+<text x="714" y="306" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV1</text>
+<text x="955" y="306" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D22</text>
+<text x="1148" y="306" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO22</text>
+<circle cx="470" cy="300" r="8" fill="#f28c28" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="300" r="8" fill="#f28c28" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="300" r="8" fill="#f28c28" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="300" r="8" fill="#f28c28" stroke="#fff" stroke-width="2"/>
+<path d="M250 355 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 355 H470" fill="none" stroke="#e5383b" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 355 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 355 H940" fill="none" stroke="#e5383b" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 355 H640" stroke="#e5383b" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="361" font-size="17" fill="#fff" font-weight="700" text-anchor="end">5 · TR</text>
+<text x="486" y="361" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV2</text>
+<text x="714" y="361" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV2</text>
+<text x="955" y="361" font-size="17" fill="#fff" font-weight="700" text-anchor="start">VP</text>
+<text x="1148" y="361" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO36</text>
+<circle cx="470" cy="355" r="8" fill="#e5383b" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="355" r="8" fill="#e5383b" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="355" r="8" fill="#e5383b" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="355" r="8" fill="#e5383b" stroke="#fff" stroke-width="2"/>
+<path d="M250 410 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 410 H470" fill="none" stroke="#a0673c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 410 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 410 H940" fill="none" stroke="#a0673c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 410 H640" stroke="#a0673c" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="416" font-size="17" fill="#fff" font-weight="700" text-anchor="end">6 · TL</text>
+<text x="486" y="416" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV3</text>
+<text x="714" y="416" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV3</text>
+<text x="955" y="416" font-size="17" fill="#fff" font-weight="700" text-anchor="start">RX2</text>
+<text x="1148" y="416" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO16</text>
+<circle cx="470" cy="410" r="8" fill="#a0673c" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="410" r="8" fill="#a0673c" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="410" r="8" fill="#a0673c" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="410" r="8" fill="#a0673c" stroke="#fff" stroke-width="2"/>
+<path d="M250 465 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 465 H470" fill="none" stroke="#e8c52a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 465 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 465 H940" fill="none" stroke="#e8c52a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 465 H640" stroke="#e8c52a" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="471" font-size="17" fill="#fff" font-weight="700" text-anchor="end">7 · D3</text>
+<text x="486" y="471" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV4</text>
+<text x="714" y="471" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV4</text>
+<text x="955" y="471" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D25</text>
+<text x="1148" y="471" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO25</text>
+<circle cx="470" cy="465" r="8" fill="#e8c52a" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="465" r="8" fill="#e8c52a" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="465" r="8" fill="#e8c52a" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="465" r="8" fill="#e8c52a" stroke="#fff" stroke-width="2"/>
+<path d="M250 520 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 520 H470" fill="none" stroke="#3cab5a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 520 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 520 H940" fill="none" stroke="#3cab5a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 520 H640" stroke="#3cab5a" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="526" font-size="17" fill="#fff" font-weight="700" text-anchor="end">2 · D1</text>
+<text x="486" y="526" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV5</text>
+<text x="714" y="526" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV5</text>
+<text x="955" y="526" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D19</text>
+<text x="1148" y="526" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO19</text>
+<circle cx="470" cy="520" r="8" fill="#3cab5a" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="520" r="8" fill="#3cab5a" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="520" r="8" fill="#3cab5a" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="520" r="8" fill="#3cab5a" stroke="#fff" stroke-width="2"/>
+<path d="M250 575 H470" fill="none" stroke="#9aa3c8" stroke-width="9"/><path d="M250 575 H470" fill="none" stroke="#000000" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 575 H940" fill="none" stroke="#9aa3c8" stroke-width="9"/><path d="M730 575 H940" fill="none" stroke="#000000" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 575 H640" stroke="#9aa3c8" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="235" y="581" font-size="17" fill="#fff" font-weight="700" text-anchor="end">3 · D0</text>
+<text x="486" y="581" font-size="17" fill="#fff" font-weight="400" text-anchor="start">HV6</text>
+<text x="714" y="581" font-size="17" fill="#fff" font-weight="400" text-anchor="end">LV6</text>
+<text x="955" y="581" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D21</text>
+<text x="1148" y="581" font-size="14" fill="#aab4e8" font-weight="400" text-anchor="end">GPIO21</text>
+<circle cx="470" cy="575" r="8" fill="#000000" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="575" r="8" fill="#000000" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="575" r="8" fill="#000000" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="575" r="8" fill="#000000" stroke="#fff" stroke-width="2"/>
+<path d="M250 640 H470" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M250 640 H470" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M730 640 H940" fill="none" stroke="#0b1030" stroke-width="11"/><path d="M730 640 H940" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+<text x="235" y="646" font-size="17" fill="#fff" font-weight="700" text-anchor="end">9 · GND</text>
+<text x="486" y="646" font-size="17" fill="#fff" font-weight="700" text-anchor="start">GND</text>
+<text x="714" y="646" font-size="17" fill="#fff" font-weight="700" text-anchor="end">GND</text>
+<text x="955" y="646" font-size="17" fill="#fff" font-weight="700" text-anchor="start">GND</text>
+<path d="M545 640 H655" stroke="#ffffff" stroke-width="5"/>
+<circle cx="250" cy="190" r="8" fill="#2f7bff" stroke="#fff" stroke-width="2"/>
+<circle cx="470" cy="190" r="8" fill="#2f7bff" stroke="#fff" stroke-width="2"/>
+<circle cx="1160" cy="190" r="8" fill="#2f7bff" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="240" r="8" fill="#35d0c0" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="240" r="8" fill="#35d0c0" stroke="#fff" stroke-width="2"/>
+<circle cx="250" cy="640" r="8" fill="#ffffff" stroke="#fff" stroke-width="2"/>
+<circle cx="470" cy="640" r="8" fill="#ffffff" stroke="#fff" stroke-width="2"/>
+<circle cx="730" cy="640" r="8" fill="#ffffff" stroke="#fff" stroke-width="2"/>
+<circle cx="940" cy="640" r="8" fill="#ffffff" stroke="#fff" stroke-width="2"/>
+<text x="145" y="676" font-size="12" fill="#aab4e8" font-weight="400" text-anchor="middle">8 · D2, gris: sin usar, aislado</text>
+<text x="40" y="768" font-size="17" fill="#ffd23f" font-weight="700" text-anchor="start">⚠ NUNCA el USB del PC y la Saturn a la vez.</text>
+<text x="40" y="793" font-size="17" fill="#ffd23f" font-weight="700" text-anchor="start">⚠ VIN va a los 5 V. 3V3 va a LV. Si los cruzas, quemas el ESP32.</text>
+<text x="40" y="818" font-size="17" fill="#e8ebff" font-weight="400" text-anchor="start">• Los colores son los de MI cable. En el tuyo pueden ser otros: compruébalo con el multímetro.</text>
+<text x="40" y="843" font-size="17" fill="#e8ebff" font-weight="400" text-anchor="start">• Cable corto: 30 a 50 cm.</text>
+</svg>
